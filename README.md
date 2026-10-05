@@ -1,2 +1,0 @@
-# velentoweb
-Demo store website
